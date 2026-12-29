@@ -31,7 +31,7 @@ It's the cheapest prototype there is, and it catches the most expensive mistakes
 
 With the size confirmed, on **9 December 2025** we placed a **rush order for 255 PCBs** with [Lion Circuits](https://www.lioncircuits.com), an Indian PCB fab in Bengaluru, so the boards would arrive in time for the Carnival. We also called Lion Circuits and asked them to push it through as fast as possible, and they agreed. **Thank you, Lion Circuits!** They delivered **300 boards**.
 
-It went right down to the wire. The package reached Kochi on **20 December 2025**, the **opening day of the Carnival**. Rather than wait for the courier to deliver it, we **went to the Blue Dart office in person** and collected it ourselves, so we had the boards in hand by **noon on day 1**. The PCBs were sponsored by **TinkerHub** (see [what it cost](#6-what-it-cost-and-who-sponsored-it)).
+It went right down to the wire. The package reached Kochi on **20 December 2025**, the **opening day of the Carnival**. After noon, the courier was out delivering packages one by one, and we were too impatient to wait for our turn. So we **went to where the delivery person was** and picked up the box ourselves. The PCBs were sponsored by **TinkerHub** (see [what it cost](#6-what-it-cost-and-who-sponsored-it)).
 
 | Delivery | Unboxing |
 |---|---|
@@ -49,7 +49,7 @@ The parts were sponsored by **MakerGram**: CR2032 cells from RX Electronics, Koc
 
 ## 4. Kitting with the community, factory style
 
-With the boards in hand at noon, there was no time to lose. That **same afternoon**, on day 1 of the Carnival, we packed the kits together with **makers from the Carnival**. 300 kits is a lot of tiny parts, so instead of packing them alone, we turned it into a **community build session** at TinkerSpace, set up like a small factory line:
+With the boards finally in hand, there was no time to lose. That **same afternoon**, on day 1 of the Carnival, we packed the kits together with **makers from the Carnival**. 300 kits is a lot of tiny parts, so instead of packing them alone, we turned it into a **community build session** at TinkerSpace, set up like a small factory line:
 
 1. **Briefing:** everyone gathered to go over the kit contents and how the line would run.
 2. **Assembly line:** volunteers sat around the table, and **each person added one part to the kit**: a PCB, the LEDs, the coin-cell holder, a CR2032.
@@ -152,7 +152,7 @@ That works out to about **₹39 per board** (₹11,790 over the 300 boards deliv
 | Design | Schematic and PCB in EasyEDA (early Dec 2025) |
 | Verify | **9 Dec 2025**: 1:1 paper printout to check board, cell and holder size |
 | Order | **9 Dec 2025**: rush order of 255 PCBs placed with Lion Circuits |
-| Delivery | **20 Dec 2025, noon** (Carnival day 1): **300 boards** collected in person from the Blue Dart office |
+| Delivery | **20 Dec 2025, after noon** (Carnival day 1): **300 boards** picked up from the courier, who was out on deliveries |
 | Kit | **20 Dec, afternoon**: 300 kits packed on a factory-style line with makers from the Carnival |
 | Test | **20 Dec, night**: test soldering session during the *Intro to Hardware* session |
 | Build | **21 Dec, from morning**: walk-in soldering station at the front of the space; anyone could solder a badge |
@@ -174,7 +174,7 @@ The schedule was tight, so the top priority was simple: **get the badge designed
 
 - **No power switch.** The community is always on ([see why](#why-theres-no-off-switch) 😄), but practically, once a cell is in, the LEDs run until the battery drains, and the only way to turn the badge off is to pop the cell out. A small slide switch or a tactile button would be a nice addition in the next revision.
 - **No panelization.** The boards were ordered as single 40 × 40 mm pieces. Panelizing them, with several badges per panel joined by V-cuts or mouse-bites, would have lowered the per-board cost and made kitting and handling faster.
-- **Plan earlier.** The boards arrived at noon on the opening day, and that only worked because Lion Circuits rushed the order and we collected the package from Blue Dart ourselves. Ordering earlier would have avoided the stress and left time for a proper prototype round before the full run.
+- **Plan earlier.** The boards arrived on the opening day, and that only worked because Lion Circuits rushed the order. Ordering earlier would have avoided the stress and left time for a proper prototype round before the full run.
 
 ---
 

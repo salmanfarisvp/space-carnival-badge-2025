@@ -64,7 +64,7 @@ This badge was designed for that event, as a wearable keepsake and a small, frie
 | Power | 1 × CR2032 (3 V lithium coin cell) |
 | Revision | v0.1 (2025). No power switch, because the community is always on ([why](STORY.md#why-theres-no-off-switch)); remove the cell to turn it off |
 | Quantity made | 300 (255 ordered, 300 delivered) |
-| Fabricated by | [Lion Circuits](https://www.lioncircuits.com) (rush order: placed 9 Dec 2025, collected at noon on 20 Dec 2025, the Carnival's opening day) |
+| Fabricated by | [Lion Circuits](https://www.lioncircuits.com) (rush order: placed 9 Dec 2025, picked up from the courier after noon on 20 Dec 2025, the Carnival's opening day) |
 | Cost | ≈ ₹52 per badge; ₹15,642 total ([breakdown](STORY.md#6-what-it-cost-and-who-sponsored-it)) |
 | Sponsors | PCBs by [TinkerHub](https://tinkerhub.org), components by [MakerGram](https://makergram.com) |
 | EDA tool | EasyEDA Standard |
